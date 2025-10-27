@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SurveyBuilder - Online Polling & Survey System</title>
+    
+    <!-- Open Graph meta tags for better social sharing -->
+    <meta property="og:title" content="SurveyBuilder - Online Polling & Survey System">
+    <meta property="og:description" content="Create surveys, collect responses, and visualize insights — all in your browser. Professional surveys, instantly.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://YOUR_USERNAME.github.io/OOAD2">
+    <meta property="og:image" content="https://YOUR_USERNAME.github.io/OOAD2/survey-preview.png">
+    
+    <!-- Twitter Card meta tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="SurveyBuilder - Online Polling & Survey System">
+    <meta name="twitter:description" content="Create surveys, collect responses, and visualize insights — all in your browser.">
+    <meta name="twitter:image" content="https://YOUR_USERNAME.github.io/OOAD2/survey-preview.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <header class="app-header">
+        <a href="#/home" class="brand">SurveyBuilder</a>
+        <nav class="nav" role="navigation" aria-label="Primary">
+            <a href="#/home" class="nav-link">Home</a>
+            <a href="#/builder" class="nav-link">Builder</a>
+            <a href="#/take" class="nav-link">Take</a>
+            <a href="#/results" class="nav-link">Results</a>
+            <a href="#/elections" class="nav-link">Elections</a>
+        </nav>
+        <div id="auth-actions" class="nav"></div>
+    </header>
+
+    <main id="app-root" class="app-root" aria-live="polite"></main>
+
+    <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+    
+
+    <script src="./app.js"></script>
+</body>
+</html>
+
